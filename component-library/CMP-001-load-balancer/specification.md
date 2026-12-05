@@ -16,7 +16,7 @@
 | Component type | Infrastructure / Traffic Management |
 | Short description | A component that distributes incoming requests across a set of backend targets according to a routing policy and target-health state. |
 | Related concepts | Client-server, HTTP, reverse proxy, health checks, routing, availability, horizontal scaling |
-| Related case studies | CS-001 URL Shortener (proposed architecture evolution); CS-007 Design a Load Balancer; CS-008 Design a CDN; CS-009 File Upload Service; CS-010 File Download Service; CS-017 URL Preview Service; CS-018 Link Preview Generator; CS-019 Webhook Delivery Platform; CS-020 HTTP Proxy; CS-021 WhatsApp |
+| Related case studies | CS-001 URL Shortener (proposed architecture evolution); CS-007 Design a Load Balancer; CS-008 Design a CDN; CS-009 File Upload Service; CS-010 File Download Service; CS-017 URL Preview Service; CS-018 Link Preview Generator; CS-019 Webhook Delivery Platform; CS-020 HTTP Proxy; CS-021 WhatsApp; CS-032 Presence System; CS-033 Online/Offline Status System; CS-034 Group Chat; CS-035 End-to-End Encrypted Messaging; CS-036 Collaborative Document Editing; CS-037 Google Docs-like Collaboration; CS-038 Real-Time Whiteboard; CS-039 Video Calling Platform; CS-040 Zoom-like Meeting Platform; CS-041 Instagram |
 | Researcher | To be assigned |
 | Reviewer | To be assigned |
 | Status | Draft reference specification |

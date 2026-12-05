@@ -10,3 +10,13 @@ case_study,CS-018,uses,component,CMP-001,Link Preview Generator APIs use load ba
 case_study,CS-019,uses,component,CMP-001,Webhook API and delivery-control traffic use load balancing across replicated platform instances.
 case_study,CS-020,uses,component,CMP-001,HTTP proxy traffic and management APIs use load balancing across replicated proxy instances.
 case_study,CS-021,uses,component,CMP-001,WhatsApp-style messaging clients and API traffic use load balancing across gateways and connection services.
+case_study,CS-032,uses,component,CMP-001,Presence connections and subscriptions are distributed across replicated connection gateways and presence services.
+case_study,CS-033,uses,component,CMP-001,Online/offline status WebSockets and APIs use load balancing across replicated gateway and status instances.
+case_study,CS-034,uses,component,CMP-001,Group chat WebSockets and APIs use load balancing across replicated gateway and delivery instances.
+case_study,CS-035,uses,component,CMP-001,E2EE messaging gateways and queue-serving APIs use load balancing across replicated instances.
+case_study,CS-036,uses,component,CMP-001,Collaborative editing WebSocket and API traffic use load balancing across replicated gateways and collaboration instances.
+case_study,CS-037,uses,component,CMP-001,Google Docs-like collaboration clients use load balancing across API and WebSocket gateways.
+case_study,CS-038,uses,component,CMP-001,Real-time whiteboard clients use load balancing across API and WebSocket gateways.
+case_study,CS-039,uses,component,CMP-001,Video calling signaling and API traffic use load balancing across replicated gateways.
+case_study,CS-040,uses,component,CMP-001,Zoom-like meeting APIs and signaling use load balancing across replicated control-plane gateways.
+case_study,CS-041,uses,component,CMP-001,Instagram feed and API traffic use load balancing across replicated application and media-edge instances.
