@@ -1,6 +1,5 @@
 source_type,source_id,relationship,target_type,target_id,notes
 case_study,CS-001,uses,component,CMP-001,Proposed evolved URL Shortener architecture uses a load balancer in front of replicated application instances.
-case_study,CS-006,uses,component,CMP-001,Proposed evolved Reverse Proxy architecture uses a load balancer to distribute connections across redundant proxy instances.
 case_study,CS-007,uses,component,CMP-001,Case Study 7 develops a system-level design for the reusable Load Balancer component.
 case_study,CS-008,uses,component,CMP-001,CDN architecture uses traffic distribution for origins and may use load balancing within delivery services.
 case_study,CS-009,uses,component,CMP-001,File upload APIs use load balancing across replicated gateway and upload-service instances.
@@ -21,3 +20,13 @@ case_study,CS-038,uses,component,CMP-001,Real-time whiteboard clients use load b
 case_study,CS-039,uses,component,CMP-001,Video calling signaling and API traffic use load balancing across replicated gateways.
 case_study,CS-040,uses,component,CMP-001,Zoom-like meeting APIs and signaling use load balancing across replicated control-plane gateways.
 case_study,CS-041,uses,component,CMP-001,Instagram feed and API traffic use load balancing across replicated application and media-edge instances.
+case_study,CS-052,uses,component,CMP-001,Reaction API and realtime update traffic use load balancing across replicated reaction and WebSocket instances.
+case_study,CS-053,uses,component,CMP-001,Comment APIs and realtime updates use load balancing across replicated comment and WebSocket instances.
+case_study,CS-054,uses,component,CMP-001,Follow APIs and relationship queries use load balancing across replicated relationship service instances.
+case_study,CS-055,uses,component,CMP-001,Social graph API and traversal traffic use load balancing across replicated graph service instances.
+case_study,CS-056,uses,component,CMP-001,Trending topic APIs and stream-processing control traffic use load balancing across replicated instances.
+case_study,CS-057,uses,component,CMP-001,Hashtag search APIs and autocomplete traffic use load balancing across replicated search and indexing services.
+case_study,CS-058,uses,component,CMP-001,Notification APIs and realtime delivery traffic use load balancing across replicated notification and WebSocket instances.
+case_study,CS-059,uses,component,CMP-001,"Story APIs and media/control traffic use load balancing across replicated application, upload, and realtime instances."
+case_study,CS-060,uses,component,CMP-001,Content moderation APIs and async review traffic use load balancing across replicated moderation instances.
+case_study,CS-061,uses,component,CMP-001,Netflix-like API and media control traffic use load balancing across replicated services and regions.

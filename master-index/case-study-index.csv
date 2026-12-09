@@ -1,6 +1,5 @@
 case_study_id,name,category,difficulty,folder,status,related_component_ids
 CS-001,Design a URL Shortener (Bitly),Web & Internet Systems,Beginner,case-studies/CS-001-url-shortener,Draft,CMP-001
-CS-006,Design a Reverse Proxy,Web & Internet Systems,Beginner-Intermediate,case-studies/CS-006-reverse-proxy,Draft,CMP-001
 CS-007,Design a Load Balancer,Web & Internet Systems,Beginner-Intermediate,case-studies/CS-007-load-balancer,Draft,CMP-001
 CS-008,Design a CDN (Content Delivery Network),Web & Internet Systems,Beginner-Intermediate,case-studies/CS-008-cdn,Draft,CMP-001
 CS-009,Design a File Upload Service,Web & Internet Systems,Beginner-Intermediate,case-studies/CS-009-file-upload-service,Draft,CMP-001
@@ -21,3 +20,13 @@ CS-038,Design Real-Time Whiteboard,Communication & Collaboration,Intermediate,ca
 CS-039,Design Video Calling Platform,Communication & Collaboration,Intermediate,case-studies/CS-039-video-calling-platform,Draft,CMP-001
 CS-040,Design a Zoom-like Meeting Platform,Communication & Collaboration,Intermediate,case-studies/CS-040-zoom-meeting-platform,Draft,CMP-001
 CS-041,Design Instagram,Social Media,Intermediate,case-studies/CS-041-instagram,Draft,CMP-001
+CS-052,Design a Like/Reaction System,Social Media,Intermediate,case-studies/CS-052-like-reaction-system,Draft,CMP-001
+CS-053,Design Comment System,Social Media,Intermediate,case-studies/CS-053-comment-system,Draft,CMP-001
+CS-054,Design Follow/Followers System,Social Media,Intermediate,case-studies/CS-054-follow-followers,Draft,CMP-001
+CS-055,Design Social Graph,Social Media,Intermediate,case-studies/CS-055-social-graph,Draft,CMP-001
+CS-056,Design Trending Topics System,Social Media,Intermediate,case-studies/CS-056-trending-topics,Draft,CMP-001
+CS-057,Design Hashtag Search,Social Media,Intermediate,case-studies/CS-057-hashtag-search,Draft,CMP-001
+CS-058,Design Social Media Notification System,Social Media,Intermediate,case-studies/CS-058-social-media-notification,Draft,CMP-001
+CS-059,Design Story/Status System,Social Media,Intermediate,case-studies/CS-059-story-status,Draft,CMP-001
+CS-060,Design Social Media Content Moderation Platform,Social Media,Intermediate,case-studies/CS-060-content-moderation,Draft,CMP-001
+CS-061,Design Netflix,Video & Media,Intermediate,case-studies/CS-061-netflix,Draft,CMP-001
