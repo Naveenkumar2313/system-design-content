@@ -1,2 +1,22 @@
 source_type,source_id,relationship,target_type,target_id,notes
 case_study,CS-001,uses,component,CMP-001,Proposed evolved URL Shortener architecture uses a load balancer in front of replicated application instances.
+case_study,CS-002,uses,component,CMP-001,Component association retained from supplied case-study index; component name and usage require catalogue verification.
+case_study,CS-003,uses,component,CMP-001,Component association retained from supplied case-study index; component name and usage require catalogue verification.
+case_study,CS-004,uses,component,CMP-001,Component association retained from supplied case-study index; component name and usage require catalogue verification.
+case_study,CS-005,uses,component,CMP-001,Component association retained from supplied case-study index; component name and usage require catalogue verification.
+case_study,CS-006,uses,component,CMP-001,Component association retained from supplied case-study index; component name and usage require catalogue verification.
+case_study,CS-012,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated analytics ingestion endpoints.
+case_study,CS-013,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated monitoring API instances.
+case_study,CS-014,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated API gateway instances.
+case_study,CS-015,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated rate-limiter service endpoints.
+case_study,CS-016,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated CAPTCHA verification endpoints.
+case_study,CS-022,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated messaging gateways.
+case_study,CS-023,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated secure messaging gateways.
+case_study,CS-024,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated workspace messaging gateways.
+case_study,CS-025,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated real-time gateways.
+case_study,CS-026,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated collaboration gateways.
+case_study,CS-027,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated mail service endpoints.
+case_study,CS-028,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated mailbox API instances.
+case_study,CS-029,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated notification submission APIs.
+case_study,CS-030,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated SMS submission APIs.
+case_study,CS-031,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated notification API instances.

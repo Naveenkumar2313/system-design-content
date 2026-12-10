@@ -1,7 +1,22 @@
 case_study_id,name,category,difficulty,folder,status,related_component_ids
 CS-001,Design a URL Shortener (Bitly),Web & Internet Systems,Beginner,case-studies/CS-001-url-shortener,Draft,CMP-001
-CS-002,Design a Pastebin,Web & Internet Systems,Beginner,case-studies/CS-002-Pastebin,Draft,CMP-002
-CS-003,Design a Web Hosting Platform,Web & Internet Systems,Beginner,case-studies/CS-003-web-hosting-platform,Draft,CMP-003
-CS-004,Design a Domain Registration System,Web & Internet Systems,Beginner,case-studies/CS-004-domain-registration-system,Draft,CMP-004
-CS-005,Design a DNS Service,Web & Internet Systems,Beginner,case-studies/CS-005-DNS,Draft,CMP-005
-CS-006,Design a Reverse Proxy,Web & Internet Systems,Beginner,case-studies/CS-006-reverse-proxy,Draft,CMP-006
+CS-002,Design a Pastebin,Web & Internet Systems,Beginner,case-studies/CS-002-pastebin,Draft,CMP-001
+CS-003,Design a Web Hosting Platform,Web & Internet Systems,Beginner,case-studies/CS-003-web-hosting-platform,Draft,CMP-001
+CS-004,Design a Domain Registration System,Web & Internet Systems,Beginner,case-studies/CS-004-domain-registration-system,Draft,CMP-001
+CS-005,Design a DNS Service,Web & Internet Systems,Beginner,case-studies/CS-005-dns,Draft,CMP-001
+CS-006,Design a Reverse Proxy,Web & Internet Systems,Beginner,case-studies/CS-006-reverse-proxy,Draft,CMP-001
+CS-012,Design a Web Analytics Platform,Web & Internet Systems,Beginner,case-studies/CS-012-web-analytics-platform,Draft,CMP-001
+CS-013,Design a Website Monitoring System,Web & Internet Systems,Beginner,case-studies/CS-013-website-monitoring-system,Draft,CMP-001
+CS-014,Design an API Gateway,Web & Internet Systems,Beginner,case-studies/CS-014-api-gateway,Draft,CMP-001
+CS-015,Design an API Rate Limiter,Web & Internet Systems,Beginner,case-studies/CS-015-api-rate-limiter,Draft,CMP-001
+CS-016,Design a CAPTCHA Service,Web & Internet Systems,Beginner,case-studies/CS-016-captcha-service,Draft,CMP-001
+CS-022,Design Telegram,Communication & Collaboration,Intermediate,case-studies/CS-022-telegram,Draft,CMP-001
+CS-023,Design Signal,Communication & Collaboration,Intermediate,case-studies/CS-023-signal,Draft,CMP-001
+CS-024,Design Slack,Communication & Collaboration,Advanced,case-studies/CS-024-slack,Draft,CMP-001
+CS-025,Design Discord,Communication & Collaboration,Advanced,case-studies/CS-025-discord,Draft,CMP-001
+CS-026,Design Microsoft Teams,Communication & Collaboration,Advanced,case-studies/CS-026-microsoft-teams,Draft,CMP-001
+CS-027,Design Email System,Communication & Collaboration,Advanced,case-studies/CS-027-email-system,Draft,CMP-001
+CS-028,Design Gmail,Communication & Collaboration,Advanced,case-studies/CS-028-gmail,Draft,CMP-001
+CS-029,Design Push Notification System,Communication & Collaboration,Advanced,case-studies/CS-029-push-notification-system,Draft,CMP-001
+CS-030,Design SMS Gateway,Communication & Collaboration,Advanced,case-studies/CS-030-sms-gateway,Draft,CMP-001
+CS-031,Design In-App Notification System,Communication & Collaboration,Advanced,case-studies/CS-031-in-app-notification-system,Draft,CMP-001
