@@ -20,3 +20,13 @@ case_study,CS-028,uses,component,CMP-001,Proposed evolved architecture uses a lo
 case_study,CS-029,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated notification submission APIs.
 case_study,CS-030,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated SMS submission APIs.
 case_study,CS-031,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated notification API instances.
+case_study,CS-042,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated Facebook social networking API instances.
+case_study,CS-043,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated post publication and timeline API instances.
+case_study,CS-044,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated professional networking API instances.
+case_study,CS-045,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated community discussion and voting API instances.
+case_study,CS-046,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated ephemeral messaging and Stories API instances.
+case_study,CS-047,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated video publication and personalized discovery API instances.
+case_study,CS-048,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated Pin management and visual discovery API instances.
+case_study,CS-049,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated conversation and social feed API instances.
+case_study,CS-050,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated feed generation and timeline retrieval API instances.
+case_study,CS-051,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated news feed ranking API instances.
