@@ -30,3 +30,13 @@ case_study,CS-058,uses,component,CMP-001,Notification APIs and realtime delivery
 case_study,CS-059,uses,component,CMP-001,"Story APIs and media/control traffic use load balancing across replicated application, upload, and realtime instances."
 case_study,CS-060,uses,component,CMP-001,Content moderation APIs and async review traffic use load balancing across replicated moderation instances.
 case_study,CS-061,uses,component,CMP-001,Netflix-like API and media control traffic use load balancing across replicated services and regions.
+case_study,CS-062,uses,component,CMP-001,YouTube-like API and video control traffic use load balancing across replicated services and regions.
+case_study,CS-063,uses,component,CMP-001,Spotify-like API and audio control traffic use load balancing across replicated services and regions.
+case_study,CS-064,uses,component,CMP-001,"Twitch-like API, chat, and ingest control traffic use load balancing across replicated services and regions."
+case_study,CS-065,uses,component,CMP-001,"TikTok-like API, upload, and playback control traffic use load balancing across replicated services and regions."
+case_study,CS-066,uses,component,CMP-001,"Instagram Reels API, upload, feed, and playback-control traffic use load balancing across replicated services and regions."
+case_study,CS-067,uses,component,CMP-001,"YouTube Shorts API, upload, feed, and playback-control traffic use load balancing across replicated services and regions."
+case_study,CS-068,uses,component,CMP-001,"Video streaming API, catalog, playback, and entitlement-control traffic use load balancing across replicated services and regions."
+case_study,CS-069,uses,component,CMP-001,"Live streaming API, ingest, chat, and playback-control traffic use load balancing across replicated services and regions."
+case_study,CS-070,uses,component,CMP-001,"Video upload and media-ingestion control traffic use load balancing across replicated upload, catalog, and processing services."
+case_study,CS-071,uses,component,CMP-001,"Transcoding orchestration and media-control traffic use load balancing across replicated scheduler, catalog, and processing services."
