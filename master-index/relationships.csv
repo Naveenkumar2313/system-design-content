@@ -30,3 +30,29 @@ case_study,CS-048,uses,component,CMP-001,Proposed evolved architecture uses a lo
 case_study,CS-049,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated conversation and social feed API instances.
 case_study,CS-050,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated feed generation and timeline retrieval API instances.
 case_study,CS-051,uses,component,CMP-001,Proposed evolved architecture uses a load balancer for replicated news feed ranking API instances.
+case_study,CS-098,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute Black Friday sale traffic across replicated service instances.
+case_study,CS-099,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute auction browsing and bid submission requests.
+case_study,CS-100,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute review submission and rating retrieval requests.
+case_study,CS-101,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute payment intent and merchant API requests.
+case_study,CS-102,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute digital wallet and payment service requests.
+case_study,CS-103,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute payment gateway and merchant checkout requests.
+case_study,CS-104,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute payment initiation and transaction status requests.
+case_study,CS-105,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute digital wallet operations across replicated API instances.
+case_study,CS-106,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute banking account and transaction service requests.
+case_study,CS-107,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute payment authorization and processing requests.
+case_study,CS-108,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute payment ledger posting and retrieval requests.
+case_study,CS-109,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute accounting journal and financial reporting requests.
+case_study,CS-110,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute transaction processing requests across replicated service instances.
+case_study,CS-111,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute reconciliation ingestion and exception management requests.
+case_study,CS-112,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute settlement obligation and status requests.
+case_study,CS-113,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute refund initiation and refund status requests.
+case_study,CS-114,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute recurring payment schedule and mandate management requests.
+case_study,CS-115,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute subscription management and billing API requests.
+case_study,CS-116,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute fraud risk assessment requests across replicated inference services.
+case_study,CS-117,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute card authorization and capture requests.
+case_study,CS-118,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute simulated order management and portfolio retrieval requests.
+case_study,CS-119,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute synthetic exchange event ingestion and balance retrieval requests.
+case_study,CS-120,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute financial event ingestion and notification inbox requests.
+case_study,CS-121,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute ride booking and trip status requests across replicated Uber-like API instances.
+case_study,CS-122,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute category-aware ride booking and trip management requests across replicated Ola-like API instances.
+case_study,CS-123,uses,component,CMP-001,Proposed evolved architecture uses a load balancer to distribute ride booking and marketplace coordination requests across replicated Lyft-like API instances.
