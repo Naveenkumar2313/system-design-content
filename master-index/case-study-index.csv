@@ -40,3 +40,28 @@ CS-068,Design Video Streaming Platform,Video & Media,Intermediate,case-studies/C
 CS-069,Design Live Streaming Platform,Video & Media,Intermediate,case-studies/CS-069-live-streaming-platform,Draft,CMP-001
 CS-070,Design Video Upload Platform,Video & Media,Intermediate,case-studies/CS-070-video-upload-platform,Draft,CMP-001
 CS-071,Design Video Transcoding Pipeline,Video & Media,Intermediate,case-studies/CS-071-video-transcoding-pipeline,Draft,CMP-001
+CS-072,Design Video Encoding Platform,Video & Media,Intermediate,case-studies/CS-072-video-encoding-platform,Draft,CMP-001
+CS-073,Design Video CDN,Video & Media,Intermediate,case-studies/CS-073-video-cdn,Draft,CMP-001
+CS-074,Design Video Recommendation Engine,Video & Media,Intermediate,case-studies/CS-074-video-recommendation-engine,Draft,CMP-001
+CS-075,Design Movie Recommendation System,Video & Media,Intermediate,case-studies/CS-075-movie-recommendation-system,Draft,CMP-001
+CS-076,Design Music Recommendation System,Video & Media,Intermediate,case-studies/CS-076-music-recommendation-system,Draft,CMP-001
+CS-077,Design Podcast Platform,Video & Media,Intermediate,case-studies/CS-077-podcast-platform,Draft,CMP-001
+CS-078,Design Music Streaming Platform,Video & Media,Intermediate,case-studies/CS-078-music-streaming-platform,Draft,CMP-001
+CS-079,Design Digital Asset Management System,Media & Content,Intermediate,case-studies/CS-079-digital-asset-management,Draft,CMP-001
+CS-080,Design Image Processing Pipeline,Media & Content,Intermediate,case-studies/CS-080-image-processing-pipeline,Draft,CMP-001
+CS-081,Design Amazon,E-Commerce,Intermediate,case-studies/CS-081-amazon,Draft,CMP-001
+CS-082,Design Flipkart,E-Commerce,Intermediate,case-studies/CS-082-flipkart,Draft,CMP-001
+CS-083,Design eBay,E-Commerce,Intermediate,case-studies/CS-083-ebay,Draft,CMP-001
+CS-085,Design E-Commerce Platform,E-Commerce,Intermediate,case-studies/CS-085-ecommerce-platform,Draft,CMP-001
+CS-086,Design Product Catalog,E-Commerce,Intermediate,case-studies/CS-086-product-catalog,Draft,CMP-001
+CS-087,Design Product Search,E-Commerce,Intermediate,case-studies/CS-087-product-search,Draft,CMP-001
+CS-088,Design Shopping Cart,E-Commerce,Intermediate,case-studies/CS-088-shopping-cart,Draft,CMP-001
+CS-089,Design Wishlist,E-Commerce,Intermediate,case-studies/CS-089-wishlist,Draft,CMP-001
+CS-090,Design Inventory Management System,E-Commerce,Intermediate,case-studies/CS-090-inventory-management-system,Draft,CMP-001
+CS-091,Design Order Management System,E-Commerce,Intermediate,case-studies/CS-091-order-management-system,Draft,CMP-001
+CS-092,Design Order Tracking System,E-Commerce,Intermediate,case-studies/CS-092-order-tracking-system,Draft,CMP-001
+CS-093,Design Pricing Engine,E-Commerce,Intermediate,case-studies/CS-093-pricing-engine,Draft,CMP-001
+CS-094,Design Discount/Coupon System,E-Commerce,Intermediate,case-studies/CS-094-discount-coupon-system,Draft,CMP-001
+CS-095,Design Product Recommendation System,E-Commerce,Intermediate,case-studies/CS-095-product-recommendation-system,Draft,CMP-001
+CS-096,Design Seller Marketplace,E-Commerce,Intermediate,case-studies/CS-096-seller-marketplace,Draft,CMP-001
+CS-097,Design Flash Sale System,E-Commerce,Intermediate,case-studies/CS-097-flash-sale-system,Draft,CMP-001
